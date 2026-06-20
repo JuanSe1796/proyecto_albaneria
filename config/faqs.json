@@ -1,0 +1,50 @@
+[
+  {
+    "id": "presupuesto_gratis",
+    "keywords": ["presupuesto gratis", "cobráis presupuesto", "coste presupuesto", "precio presupuesto", "cuánto cuesta el presupuesto", "visita gratis"],
+    "question": "¿Hacéis presupuesto gratis?",
+    "answer": "Sí, el presupuesto es completamente gratuito y sin compromiso. Un técnico visitará el inmueble para evaluar el trabajo y prepararte un presupuesto detallado en 24-48 horas."
+  },
+  {
+    "id": "zonas_cobertura",
+    "keywords": ["dónde trabajáis", "zonas", "cobertura", "ciudades", "llegáis a", "trabajáis en", "zona de trabajo", "área"],
+    "question": "¿En qué zonas trabajáis?",
+    "answer": "Trabajamos en Madrid capital y toda la Comunidad de Madrid, Barcelona y área metropolitana, y Valencia ciudad. Si tu zona no aparece, consúltanos igualmente porque podemos valorarlo. 📍"
+  },
+  {
+    "id": "garantia",
+    "keywords": ["garantía", "garantizan", "si sale mal", "defecto", "problemas después", "responsabilidad"],
+    "question": "¿Ofrecéis garantía en los trabajos?",
+    "answer": "Todos nuestros trabajos incluyen garantía: 5 años en reformas estructurales (albañilería), 2 años en pintura y 3 años en instalaciones de fontanería. Todo por escrito en el contrato."
+  },
+  {
+    "id": "tiempo_obra",
+    "keywords": ["cuánto tarda", "tiempo", "duración", "semanas", "meses", "cuándo acaban", "plazo"],
+    "question": "¿Cuánto tarda una reforma?",
+    "answer": "Depende del alcance: una habitación se pinta en 1-2 días, un baño completo toma 1-2 semanas, y una reforma integral de vivienda puede llevar 4-8 semanas. En el presupuesto siempre indicamos el plazo estimado."
+  },
+  {
+    "id": "materiales",
+    "keywords": ["materiales", "qué incluye", "material", "sin materiales", "con materiales", "quién compra"],
+    "question": "¿El presupuesto incluye materiales?",
+    "answer": "Sí, salvo que el cliente prefiera encargarse. Presentamos presupuesto con y sin materiales para que elijas la opción que más te convenga. Trabajamos con proveedores de confianza y podemos conseguir buenos precios."
+  },
+  {
+    "id": "pago",
+    "keywords": ["cómo se paga", "pago", "forma de pago", "anticipo", "señal", "financiación", "plazos de pago"],
+    "question": "¿Cómo es la forma de pago?",
+    "answer": "Normalmente pedimos un 30% al inicio de la obra para materiales, y el resto al finalizar. Para obras grandes podemos acordar pagos parciales por fases. Aceptamos transferencia bancaria."
+  },
+  {
+    "id": "licencias",
+    "keywords": ["licencia", "permiso", "ayuntamiento", "obra mayor", "obra menor", "trámites"],
+    "question": "¿Gestionáis las licencias de obra?",
+    "answer": "Sí, nos encargamos de todos los trámites administrativos: licencias de obra, comunicaciones al ayuntamiento y gestión con la comunidad de vecinos si fuera necesario. Sin coste adicional en reformas integrales."
+  },
+  {
+    "id": "referencias",
+    "keywords": ["referencias", "trabajos anteriores", "portfolio", "fotos", "ejemplos", "experiencia", "clientes"],
+    "question": "¿Puedo ver trabajos anteriores?",
+    "answer": "¡Claro! Tenemos portfolio fotográfico de más de 200 proyectos realizados. Durante la visita de presupuesto te lo enseñamos con detalle, o puedes pedirlo a tu asesor y te lo enviamos por WhatsApp."
+  }
+]

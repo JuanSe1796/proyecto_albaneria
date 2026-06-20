@@ -1,0 +1,46 @@
+{
+  "available_slots": [
+    {
+      "id": 1,
+      "display": "Lunes 23 de junio, 10:00h",
+      "date": "2026-06-23",
+      "time": "10:00",
+      "asesor": "Carlos Martínez"
+    },
+    {
+      "id": 2,
+      "display": "Lunes 23 de junio, 17:00h",
+      "date": "2026-06-23",
+      "time": "17:00",
+      "asesor": "Carlos Martínez"
+    },
+    {
+      "id": 3,
+      "display": "Martes 24 de junio, 11:00h",
+      "date": "2026-06-24",
+      "time": "11:00",
+      "asesor": "Ana López"
+    },
+    {
+      "id": 4,
+      "display": "Miércoles 25 de junio, 09:00h",
+      "date": "2026-06-25",
+      "time": "09:00",
+      "asesor": "Ana López"
+    },
+    {
+      "id": 5,
+      "display": "Jueves 26 de junio, 16:00h",
+      "date": "2026-06-26",
+      "time": "16:00",
+      "asesor": "Carlos Martínez"
+    },
+    {
+      "id": 6,
+      "display": "Viernes 27 de junio, 10:00h",
+      "date": "2026-06-27",
+      "time": "10:00",
+      "asesor": "Ana López"
+    }
+  ]
+}
